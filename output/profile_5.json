@@ -1,0 +1,37 @@
+{
+  "public_identifier": "sam-jones",
+  "linkedin_url": "https://www.linkedin.com/in/sam-jones/",
+  "first_name": "Sam",
+  "last_name": "Jones",
+  "full_name": "Sam Jones",
+  "headline": "CTO & Co-Founder",
+  "current_role_title": "CTO",
+  "company_name": "DevToolsCo",
+  "location_name": "San Francisco, CA",
+  "summary": "Building the future of dev tools.",
+  "positions": [
+    {
+      "title": "CTO",
+      "company_name": "DevToolsCo",
+      "location": "SF"
+    },
+    {
+      "title": "Advisor",
+      "company_name": "StartupX",
+      "location": "Remote"
+    },
+    {
+      "title": "Intern",
+      "company_name": "BigCorp",
+      "location": "NYC"
+    }
+  ],
+  "educations": [
+    {
+      "school_name": "Stanford",
+      "degree_name": "BS",
+      "field_of_study": "Computer Science"
+    }
+  ],
+  "profile_text": "cto & co-founder building the future of dev tools. san francisco, ca cto devtoolsco sf advisor startupx remote intern bigcorp nyc stanford bs computer science"
+}

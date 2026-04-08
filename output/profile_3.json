@@ -1,0 +1,32 @@
+{
+  "public_identifier": "maria-garcia-77",
+  "linkedin_url": "https://www.linkedin.com/in/maria-garcia-77/",
+  "first_name": "Maria",
+  "last_name": "Garcia",
+  "full_name": "Maria Garcia",
+  "headline": "Founder | GTM",
+  "current_role_title": "Founder",
+  "company_name": "Martian Crown",
+  "location_name": "Madrid, Spain",
+  "summary": "",
+  "positions": [
+    {
+      "title": "Consultant",
+      "company_name": "Freelance",
+      "location": "Madrid"
+    },
+    {
+      "title": "Founder",
+      "company_name": "Martian Crown",
+      "location": "Madrid"
+    }
+  ],
+  "educations": [
+    {
+      "school_name": "IE University",
+      "degree_name": "MBA",
+      "field_of_study": ""
+    }
+  ],
+  "profile_text": "founder | gtm madrid, spain consultant freelance madrid founder martian crown madrid ie university mba"
+}

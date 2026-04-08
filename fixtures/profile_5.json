@@ -1,0 +1,35 @@
+{
+  "public_identifier": "  sam-jones  ",
+  "first_name": "  Sam  ",
+  "last_name": "  Jones  ",
+  "headline": "  CTO  &  Co-Founder  ",
+  "summary": "  Building   the   future   of   dev   tools.  ",
+  "location_name": "  San Francisco,   CA  ",
+  "positions": [
+    {
+      "title": "  CTO  ",
+      "company_name": "  DevToolsCo  ",
+      "location": "  SF  ",
+      "date_range": { "start": { "year": 2022 }, "end": null }
+    },
+    {
+      "title": "  Advisor  ",
+      "company_name": "  StartupX  ",
+      "location": "  Remote  ",
+      "date_range": { "start": { "year": 2023 }, "end": null }
+    },
+    {
+      "title": "  Intern  ",
+      "company_name": "  BigCorp  ",
+      "location": "  NYC  ",
+      "date_range": { "start": { "year": 2019 }, "end": { "year": 2020 } }
+    }
+  ],
+  "educations": [
+    {
+      "school_name": "  Stanford  ",
+      "degree_name": "  BS  ",
+      "field_of_study": "  Computer Science  "
+    }
+  ]
+}
